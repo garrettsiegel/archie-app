@@ -27,7 +27,7 @@ h1, h2, h3 { text-wrap: balance; }
   .t-title { font-size: 1.25rem; line-height: 1.2; font-weight: 750; letter-spacing: -0.008em; }
   .t-body { font-size: 1.0625rem; line-height: 1.5; font-weight: 400; }
   .t-meta { font-size: 0.8125rem; line-height: 1.5; font-weight: 400; }
-  .t-label { font-size: 0.8125rem; line-height: 1.5; font-weight: 700; font-stretch: 125%; letter-spacing: 0.08em; text-transform: uppercase; }
+  .t-label { font-size: 0.8125rem; line-height: 1.5; font-weight: 700; font-stretch: 125%; letter-spacing: 0.02em; }
 }
 ::selection { background: var(--color-signal); color: #fff; }
 :focus-visible { outline: 3px solid var(--color-signal); outline-offset: 3px; }

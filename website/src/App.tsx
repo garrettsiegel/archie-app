@@ -51,10 +51,10 @@ export const App = () => (
         <h1 id="hero-title" className="t-hero col-span-12 m-0">
           <span className="block">The Mac app</span>{' '}
           <span className="block">for ArchieML in</span>{' '}
-          <span className="block">Google Docs.</span>
+          <span className="block">Google Docs</span>
         </h1>
         <div className="col-span-12 mt-8 grid grid-cols-12 gap-x-4 gap-y-5 border-t border-ink pt-6">
-          <p className="t-lead col-span-12 m-0 text-signal md:col-span-4">Every ArchieML tool, in one app.</p>
+          <p className="t-lead col-span-12 m-0 text-signal md:col-span-4">Every ArchieML tool, in one app</p>
           <p className="t-body col-span-12 m-0 md:col-span-5">
             A standalone Mac app with your Google Doc inside. Snippets, templates, live data, checks and publishing sit right beside it, so nothing is typed by hand or rigged up in Apps Script.
           </p>
@@ -67,13 +67,13 @@ export const App = () => (
           </div>
         </div>
         <figure className="col-span-12 m-0 mt-12 grid grid-cols-12 gap-x-4 gap-y-3">
-          <figcaption className="t-title col-span-12 md:col-span-3">Checks run as you type, right beside the doc.</figcaption>
+          <figcaption className="t-title col-span-12 md:col-span-3">Checks run as you type, right beside the doc</figcaption>
           <div className="col-span-12 md:col-span-9"><HeroShot /></div>
         </figure>
       </section>
 
       <section id="features" aria-labelledby="features-title" className={`${grid} mt-24 sm:mt-32`}>
-        <SectionHead id="features-title" title="Everything an ArchieML doc needs." aside={<><span className="[@media(hover:none)]:hidden">Hover over any part to see what it does. </span>It works, too: pick a snippet, then open the Data and Issues tabs.</>} />
+        <SectionHead id="features-title" title="Everything an ArchieML doc needs" aside={<><span className="[@media(hover:none)]:hidden">Hover over any part to see what it does. </span>It works, too: pick a snippet, then open the Data and Issues tabs.</>} />
         <div className="col-span-12 mt-10">
           <LabeledDemo />
         </div>
@@ -82,7 +82,7 @@ export const App = () => (
 
       <section id="install" aria-labelledby="install-title" className="mt-24 bg-ink text-paper sm:mt-32">
         <div className={`${grid} py-14 sm:py-20`}>
-          <h2 id="install-title" className="t-section col-span-12 m-0">Install in a minute.</h2>
+          <h2 id="install-title" className="t-section col-span-12 m-0">Install in a minute</h2>
           <div id="install-command" className="col-span-12 mt-10 grid scroll-mt-28 grid-cols-12 gap-x-4 gap-y-4 border-t border-paper pt-4">
             <h3 className="t-title col-span-12 m-0 flex gap-3 md:col-span-3"><span className="text-signal tabular-nums">1</span>Copy this&nbsp;line</h3>
             <div className="col-span-12 min-w-0 md:col-span-9"><InstallCommand /></div>

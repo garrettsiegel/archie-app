@@ -77,7 +77,7 @@ export const LabeledDemo = () => {
           {box && feature && (
             <motion.div key={active} aria-hidden className="pointer-events-none absolute inset-0"
               initial={reduce ? false : { opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.15 }}>
-              <div className="absolute border-[3px] border-signal shadow-[0_0_0_4px_rgb(214_46_11/0.25)]"
+              <div className="absolute border-[3px] border-signal"
                 style={{ left: box.left - PAD, top: box.top - PAD, width: box.width + PAD * 2, height: box.height + PAD * 2 }} />
               <div className="absolute hidden h-[3px] bg-signal md:block" style={{ left: lineX, top: lineY - 1.5, width: Math.max(calloutLeft - lineX, 0) }} />
               <div className="absolute hidden border-l-4 border-signal bg-ink p-4 text-paper md:block"

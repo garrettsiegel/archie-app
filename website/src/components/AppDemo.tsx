@@ -63,7 +63,7 @@ type Tab = (typeof TABS)[number]['id']
 const PART_FOR_TAB: Partial<Record<Tab, string>> = { data: 'data', issues: 'issues', upload: 'publish' }
 
 const SectionLabel = ({ children }: { children: ReactNode }) => (
-  <div className="mx-1 mt-3.5 mb-1.5 text-[11px] font-bold tracking-[0.06em] uppercase" style={{ color: C.muted }}>{children}</div>
+  <div className="mx-1 mt-4 mb-2 text-[12px] font-semibold" style={{ color: C.muted }}>{children}</div>
 )
 
 export const AppDemo = () => {
@@ -87,7 +87,7 @@ export const AppDemo = () => {
       {/* Sidebar */}
       <div className="flex min-h-0 flex-1 flex-col md:border-r" style={{ borderColor: C.line }}>
         <div className="px-3.5 pt-[38px] pb-2.5">
-          <div className="mb-2 text-[15px] font-bold">Archie Editor</div>
+          <div className="mb-2 text-[15px] font-semibold">Archie Editor</div>
           <div className="flex gap-1" aria-hidden>
             {NAV.map((d, i) => (
               <span key={i} className="grid h-[26px] min-w-[28px] place-items-center rounded-md border" style={{ borderColor: C.line, background: C.panel, opacity: i === 0 ? 0.4 : 1 }}><Svg d={d} /></span>
@@ -95,7 +95,7 @@ export const AppDemo = () => {
           </div>
           <div className="mt-2 flex items-center gap-2">
             <span className="min-w-0 flex-1 truncate" style={{ color: C.muted }}>Summer lineup</span>
-            <span data-part="preview" className="inline-flex min-h-7 items-center gap-1.5 rounded-full border py-1 pr-[11px] pl-[9px] text-[12.5px] font-semibold" style={{ borderColor: C.accent, background: C.soft, color: C.accent }}>
+            <span data-part="preview" className="inline-flex min-h-7 items-center gap-1.5 rounded-md border py-1 pr-3 pl-2 text-[12px] font-semibold" style={{ borderColor: C.accent, background: C.panel, color: C.accent }}>
               <Svg size={15} d={<g><path d="M1.5 8S4 3.5 8 3.5 14.5 8 14.5 8 12 12.5 8 12.5 1.5 8 1.5 8z" /><circle cx="8" cy="8" r="2" /></g>} />Preview
             </span>
           </div>
@@ -107,9 +107,9 @@ export const AppDemo = () => {
             return (
               <button key={t.id} type="button" role="tab" aria-selected={on} onClick={() => setTab(t.id)} data-part={PART_FOR_TAB[t.id]}
                 className="flex min-h-7 min-w-0 flex-1 cursor-pointer items-center justify-center gap-1 rounded-md border-0 px-0.5 py-[3px] text-[12px] whitespace-nowrap"
-                style={{ background: on ? C.soft : 'transparent', color: on ? C.accent : C.muted, fontWeight: on ? 650 : 500 }}>
+                style={{ background: on ? C.soft : 'transparent', color: on ? C.accent : C.muted, fontWeight: on ? 600 : 500 }}>
                 <Svg size={13} d={t.icon} />{t.label}
-                {t.id === 'issues' && issues.length > 0 && <span className="rounded-lg px-[5px] text-[10.5px] font-bold tabular-nums" style={{ background: C.warn, color: C.bg }}>{issues.length}</span>}
+                {t.id === 'issues' && issues.length > 0 && <span className="rounded-lg px-[5px] text-[11px] font-semibold tabular-nums" style={{ background: C.warn, color: C.bg }}>{issues.length}</span>}
               </button>
             )
           })}
@@ -123,7 +123,7 @@ export const AppDemo = () => {
                 <div className="rounded-md border px-2 py-1.5" style={{ borderColor: C.field, background: C.panel, color: C.muted }}>e.g. headline, speakers</div>
                 <div className="mt-1 text-[12px]" style={{ color: C.muted }}>Fills in {'{name}'} and [name]. Leave empty for a placeholder.</div>
               </div>
-              <div className="mx-1 my-1.5 text-[11px] tracking-[0.06em] uppercase" style={{ color: C.muted }}>▸ Open a doc</div>
+              <div className="mx-1 my-2 text-[12px] font-semibold" style={{ color: C.muted }}>▸ Open a doc</div>
               <div className="mt-2 flex items-center gap-1.5 rounded-md border px-2 py-1.5" style={{ borderColor: C.field, background: C.panel, color: C.muted }}>
                 <Svg size={14} d={<g><circle cx="7" cy="7" r="4.5" /><path d="m10.5 10.5 3 3" /></g>} />Filter snippets
               </div>
@@ -153,8 +153,8 @@ export const AppDemo = () => {
                   </form>
                 ) : (
                   <button type="button" onClick={() => setForm({ name: '', night: '' })}
-                    className="mb-1 block w-full cursor-pointer rounded-[7px] border border-transparent px-[9px] py-[7px] text-left transition-colors hover:border-[#3a3936] hover:bg-[#262624]">
-                    <code className="block font-mono text-[12.5px] font-semibold" style={{ color: C.accent }}>Acts</code>
+                    className="mb-1 block w-full cursor-pointer rounded-md border border-transparent p-2 text-left transition-colors hover:border-[#3a3936] hover:bg-[#262624]">
+                    <code className="block font-mono text-[12px] font-semibold" style={{ color: C.text }}>Acts</code>
                     <span className="block text-[12px]" style={{ color: C.muted }}>List of items · [acts]</span>
                   </button>
                 )}
@@ -168,8 +168,8 @@ export const AppDemo = () => {
                   <SectionLabel>{g.group}</SectionLabel>
                   {g.items.map((s) => (
                     <button key={s.label} type="button" onClick={() => setLines((l) => [...l, ...s.make(l)])}
-                      className="mb-1 block w-full cursor-pointer rounded-[7px] border border-transparent px-[9px] py-[7px] text-left transition-colors hover:border-[#3a3936] hover:bg-[#262624]">
-                      <code className="block font-mono text-[12.5px] font-semibold" style={{ color: C.accent }}>{s.label}</code>
+                      className="mb-1 block w-full cursor-pointer rounded-md border border-transparent p-2 text-left transition-colors hover:border-[#3a3936] hover:bg-[#262624]">
+                      <code className="block font-mono text-[12px] font-semibold" style={{ color: C.text }}>{s.label}</code>
                       <span className="block text-[12px]" style={{ color: C.muted }}>{s.hint}</span>
                     </button>
                   ))}
@@ -183,7 +183,7 @@ export const AppDemo = () => {
             ? <p className="m-1" style={{ color: C.muted }}>No problems found.</p>
             : issues.map((i) => (
               <div key={`${i.line}-${i.message}`} className="mb-1 rounded-[7px] px-[9px] py-[7px]">
-                <code className="block font-mono text-[12.5px] font-semibold" style={{ color: C.accent }}>{lines[i.line - 1]}</code>
+                <code className="block font-mono text-[12px] font-semibold" style={{ color: C.text }}>{lines[i.line - 1]}</code>
                 <span className="block text-[12px]" style={{ color: i.severity === 'error' ? C.error : C.warn }}>Line {i.line}: {i.message}</span>
               </div>
             )))}
@@ -191,7 +191,7 @@ export const AppDemo = () => {
             ? <p className="m-1" style={{ color: C.muted }}>No {'{objects}'} or [arrays] yet.</p>
             : outline.map((o) => (
               <div key={o.line} className="mb-1 rounded-[7px] px-[9px] py-[7px]">
-                <code className="block font-mono text-[12.5px] font-semibold" style={{ color: C.accent }}>{o.label}</code>
+                <code className="block font-mono text-[12px] font-semibold" style={{ color: C.text }}>{o.label}</code>
                 <span className="block text-[12px]" style={{ color: C.muted }}>Line {o.line}</span>
               </div>
             )))}
